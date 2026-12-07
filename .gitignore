@@ -1,0 +1,46 @@
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Test and coverage cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE and editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Generated model checkpoints
+checkpoints/*
+!checkpoints/.gitkeep
+
+# Generated experiment outputs
+experiments/*
+!experiments/.gitkeep
+
+# Python packaging
+build/
+dist/
+*.egg-info/

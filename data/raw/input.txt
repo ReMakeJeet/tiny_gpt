@@ -1,0 +1,16 @@
+hello world
+hello there
+the cat is sleeping
+the dog is running
+the cat is running
+the dog is sleeping
+machine learning is interesting
+neural networks learn from examples
+language models predict the next token
+we are building a tiny language model
+a cat is an animal
+a dog is an animal
+the world is full of interesting things
+learning requires experiments
+experiments help us understand systems
+we build models using numerical operations

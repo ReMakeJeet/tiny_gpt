@@ -1,0 +1,1 @@
+Get-Content .\data\raw\input.txt
